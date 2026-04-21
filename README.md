@@ -1,5 +1,6 @@
-# 3 items about me
+# 4 items about me
 
 - I love Git
 - I like Netology
 - I don`t have a cat
+- I like hot coffee
